@@ -1,0 +1,101 @@
+# ==============================================================================
+# TicketFlow Engine — Main Configuration
+# Copy this file to `config.yml` (already included by default) and fill in IDs.
+# ==============================================================================
+
+branding:
+  name: "Support Desk"
+  color: "#5865F2"
+  successColor: "#57F287"
+  warningColor: "#FEE75C"
+  dangerColor: "#ED4245"
+  footerText: "TicketFlow Engine • Open-Source Support System"
+  thumbnailUrl: ""
+
+panel:
+  title: "Need Assistance? Open a Support Ticket"
+  description: |
+    Select the department below that best matches your inquiry.
+    A private support channel will be created for you immediately.
+  # Choose "select" (dropdown menu) or "buttons" (row of category buttons)
+  style: "select"
+  placeholder: "Choose a support category..."
+
+channels:
+  # Discord Category ID where new ticket channels will be created (optional)
+  defaultCategoryId: ""
+  # Channel ID where HTML & Markdown transcripts and close logs are posted
+  transcriptLogChannelId: ""
+
+roles:
+  # Staff role IDs that can view, claim, and manage all tickets
+  staffRoleIds: []
+  # Founder / Admin role IDs exempt from all cooldowns and rate limits
+  founderRoleIds: []
+
+localization:
+  # Send a bilingual (EN + RO) greeting on ticket creation, then auto-switch
+  # to the user's detected language once they send their first message
+  bilingualGreeting: true
+  autoDetectLanguage: true
+  defaultLanguage: "en"
+  supportedLanguages:
+    - "en"
+    - "ro"
+
+antiSpam:
+  # Maximum concurrent open tickets allowed per non-staff user
+  maxOpenTicketsPerUser: 2
+  # Cooldown in seconds before a user can open another ticket
+  ticketCreateCooldownSeconds: 120
+  # Per-user message rate limiting inside ticket channels
+  messageWindowSeconds: 10
+  maxMessagesPerWindow: 6
+
+transcripts:
+  # Automatically generate and upload standalone dark-mode HTML & Markdown transcripts
+  enabled: true
+  generateHtml: true
+  generateMarkdown: true
+  # Also attempt to send the transcript to the ticket creator via DM
+  dmUserOnClose: true
+  # Seconds to wait before deleting the closed ticket channel
+  closeDelaySeconds: 5
+
+categories:
+  - id: "general"
+    label: "General Support"
+    emoji: "💬"
+    description: "Questions, account help, and general inquiries."
+    categoryId: ""
+    staffRoleIds: []
+    # Optional: Grant a temporary role while this ticket is active (e.g., Customer / Client access)
+    tempRoleId: ""
+    tempRoleDurationMinutes: 60
+
+  - id: "billing"
+    label: "Billing & Orders"
+    emoji: "💳"
+    description: "Purchases, upgrades, invoices, and payment support."
+    categoryId: ""
+    staffRoleIds: []
+    tempRoleId: ""
+    tempRoleDurationMinutes: 120
+
+  - id: "bug"
+    label: "Bug Report"
+    emoji: "🐛"
+    description: "Report technical issues, crashes, or unexpected behavior."
+    categoryId: ""
+    staffRoleIds: []
+    tempRoleId: ""
+    tempRoleDurationMinutes: 0
+
+  - id: "partnership"
+    label: "Partnerships & Staff"
+    emoji: "🤝"
+    description: "Collaborations, creator inquiries, and team applications."
+    categoryId: ""
+    staffRoleIds: []
+    tempRoleId: ""
+    tempRoleDurationMinutes: 0

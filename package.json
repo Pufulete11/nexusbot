@@ -1,0 +1,33 @@
+{
+  "name": "ticketflow-engine",
+  "version": "1.0.0",
+  "description": "Modular, YAML-configurable Discord support & ticket bot with automatic language detection, temporary role access, anti-spam protection, and standalone HTML/Markdown transcripts.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "test": "node --test tests/*.test.js",
+    "lint:syntax": "node --check src/index.js && node --check src/deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discordjs",
+    "ticket-bot",
+    "support-bot",
+    "transcript",
+    "moderation",
+    "automation"
+  ],
+  "author": "Pufulete11",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "js-yaml": "^4.1.0"
+  }
+}
