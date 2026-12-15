@@ -1,4 +1,4 @@
-# Contributing to TicketFlow Engine
+# Contributing to NexusBot
 
 Thank you for contributing to `ticketflow-engine`!
 
