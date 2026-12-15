@@ -1,11 +1,11 @@
-# TicketFlow Engine
+# NexusBot
 
 [![CI](https://github.com/Pufulete11/ticketflow-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Pufulete11/ticketflow-engine/actions/workflows/ci.yml)
 [![Node.js 18.17+](https://img.shields.io/badge/node-%3E%3D18.17.0-339933.svg)](https://nodejs.org/)
 [![discord.js v14](https://img.shields.io/badge/discord.js-v14-5865F2.svg)](https://discord.js.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**TicketFlow Engine** is a modern, modular, self-hosted Discord support & ticket bot built with **Node.js** and **discord.js v14**. Configured entirely through a single `config.yml` file, it includes interactive modals, automatic user language detection, temporary role access grants, anti-spam rate limiting, and standalone dark-mode HTML/Markdown transcripts—with zero paywalls.
+**NexusBot** is a modern, modular, self-hosted Discord support & ticket bot built with **Node.js** and **discord.js v14**. Configured entirely through a single `config.yml` file, it includes interactive modals, automatic user language detection, temporary role access grants, anti-spam rate limiting, and standalone dark-mode HTML/Markdown transcripts—with zero paywalls.
 
 ---
 
@@ -103,7 +103,7 @@ ticketflow-engine/
 
 ## Running Tests
 
-`ticketflow-engine` uses Node's built-in test runner with zero extra test dependencies:
+`NexusBot` uses Node's built-in test runner with zero extra test dependencies:
 
 ```bash
 npm test
