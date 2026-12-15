@@ -1,5 +1,5 @@
 {
-  "name": "ticketflow-engine",
+  "name": "nexusbot",
   "version": "1.0.0",
   "description": "Modular, YAML-configurable Discord support & ticket bot with automatic language detection, temporary role access, anti-spam protection, and standalone HTML/Markdown transcripts.",
   "type": "module",
